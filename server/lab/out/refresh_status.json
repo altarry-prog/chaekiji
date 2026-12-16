@@ -6,7 +6,7 @@
    "isbn": "9788936434120",
    "ok": true,
    "owned": 16,
-   "available": 13
+   "available": 14
   },
   {
    "isbn": "9788972756194",
@@ -24,7 +24,7 @@
    "isbn": "9791195794799",
    "ok": true,
    "owned": 15,
-   "available": 11
+   "available": 12
   },
   {
    "isbn": "9791191824001",
@@ -36,5 +36,5 @@
  "calls": 83,
  "via": "http",
  "result": "성공",
- "generated": "2026-12-16 00:05 KST"
+ "generated": "2026-12-16 18:19 KST"
 }

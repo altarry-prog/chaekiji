@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "mode": "live",
  "books": [
   {
@@ -36,5 +36,5 @@
  "calls": 83,
  "via": "http",
  "result": "성공",
- "generated": "2026-12-17 10:34 KST"
+ "generated": "2026-12-18 08:48 KST"
 }

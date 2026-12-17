@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "mode": "live",
  "books": [
   {
    "isbn": "9788936434120",
    "ok": true,
    "owned": 16,
-   "available": 14
+   "available": 13
   },
   {
    "isbn": "9788972756194",
@@ -18,23 +18,23 @@
    "isbn": "9791161571188",
    "ok": true,
    "owned": 16,
-   "available": 12
+   "available": 13
   },
   {
    "isbn": "9791195794799",
    "ok": true,
    "owned": 15,
-   "available": 12
+   "available": 13
   },
   {
    "isbn": "9791191824001",
    "ok": true,
    "owned": 16,
-   "available": 14
+   "available": 13
   }
  ],
  "calls": 83,
  "via": "http",
  "result": "성공",
- "generated": "2026-12-16 18:19 KST"
+ "generated": "2026-12-17 10:34 KST"
 }

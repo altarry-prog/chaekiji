@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "mode": "live",
  "books": [
   {
@@ -34,7 +34,7 @@
   }
  ],
  "calls": 83,
- "via": "https",
+ "via": "http",
  "result": "성공",
- "generated": "2027-01-01 10:32 KST"
+ "generated": "2027-01-02 10:29 KST"
 }
